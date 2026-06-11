@@ -13,15 +13,15 @@ database_id = "47244f77-db73-4782-87c9-5e5b6efd588c" # 你的database_id
 # 环境变量
 [vars]
 # FORWARD_RULES="[{"prefix":"vip","email":"a@example.com"},{"prefix":"*","email":"example@qq.com"}]"
-ADMIN_NAME=""
-ADMIN_PASSWORD=""
+ADMIN_NAME="admin"
+ADMIN_PASSWORD="1qaz@wsx"
 GUEST_PASSWORD="guest"
-JWT_TOKEN="dfvhluhdaslufhvdv"
-JWT_TOKENGUEST_PASSWORD="dfsfsfxzcv"
+JWT_TOKEN="1qaz@wsx"
+JWT_TOKENGUEST_PASSWORD="1qaz@wsx"
 SESSION_EXPIRE_DAYS="365"
-MAIL_DOMAIN="你的域名列表"
-RESEND_API_KEY="RESEND发件密钥"
-SENDFLARE_API_KEY="SENDFLARE发件密钥"
+MAIL_DOMAIN="happyread.top"
+RESEND_API_KEY="1qaz@wsx"
+SENDFLARE_API_KEY="1qaz@wsx"
 CYBERPERSONS_API_KEY="CYBERPERSONS发件密钥"
 
 
